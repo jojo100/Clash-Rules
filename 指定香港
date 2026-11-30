@@ -1,8 +1,8 @@
 # 香港-自动 域名规则
-- DOMAIN,pt.gtkpw.xyz,香港-自动
-- DOMAIN-SUFFIX,bocpt.com,香港-自动
-- DOMAIN-KEYWORD,eformweb,香港-自动
-- DOMAIN-SUFFIX,prudential.com.hk,香港-自动
-- DOMAIN-KEYWORD,bocpt,香港-自动
-- DOMAIN-KEYWORD,empf,香港-自动
-- DOMAIN-SUFFIX,empf.org.hk,香港-自动
+DOMAIN,pt.gtkpw.xyz
+DOMAIN-SUFFIX,bocpt.com
+DOMAIN-KEYWORD,eformweb
+DOMAIN-SUFFIX,prudential.com.hk
+DOMAIN-KEYWORD,bocpt
+DOMAIN-KEYWORD,empf
+DOMAIN-SUFFIX,empf.org.hk
