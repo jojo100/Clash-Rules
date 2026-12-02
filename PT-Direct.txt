@@ -1,4 +1,7 @@
 ##PT网站###直连
+DOMAIN-SUFFIX,gtkpw.xyz
+DOMAIN-SUFFIX,gtk.pw
+DOMAIN-KEYWORD,gtk
 DOMAIN-SUFFIX,muxuege.org
 DOMAIN-KEYWORD,muxuege
 DOMAIN-SUFFIX,agsvpt.com
