@@ -1,4 +1,6 @@
 ##PT网站###直连
+DOMAIN-SUFFIX,myaltbox.com
+DOMAIN-KEYWORD,myaltbox
 DOMAIN-SUFFIX,gtkpw.xyz
 DOMAIN-SUFFIX,gtk.pw
 DOMAIN-KEYWORD,gtk
